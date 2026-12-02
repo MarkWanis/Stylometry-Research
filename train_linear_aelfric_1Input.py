@@ -594,6 +594,10 @@ def load_model(path):
     global config
     checkpoint = torch.load(path, map_location=device)
     config = checkpoint["config"]
+    fileOverwrite = True #change this variable to switch between the headerless file and the original one
+    if(fileOverwrite):
+        config["aelfric_path"] = "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric"
+        config["unknown_path"] = "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown"
     model = LinearBinaryModel().to(device)
     model.load_state_dict(checkpoint["model_state_dict"])
     logging.info(f"Loaded model from {path}")
