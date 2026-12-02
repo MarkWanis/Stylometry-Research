@@ -32,10 +32,10 @@ config: dict = {
     "test_split": 0.2,
     "aelfric_threshold": 0.1,
     "random_seed": 11,
-    "num_samples": int(1e4),
+    "num_samples": int(1e8),
     "C": 0.1,
-    "aelfric_path": "data/sorted_embeddings/Train/Large Chunk/Aelfric",
-    "unknown_path": "data/sorted_embeddings/Train/Large Chunk/Unknown"
+    "aelfric_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric",
+    "unknown_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown"
 }
 
 accuracy_data: dict = {}

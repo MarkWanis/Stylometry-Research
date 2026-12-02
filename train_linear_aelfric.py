@@ -36,7 +36,7 @@ config: dict = {
     "threshold": 0.3,
     "learning_rate": 5e-5,
     "random_seed": 11,
-    "num_samples": int(1e4),
+    "num_samples": int(1e8),
     "aelfric_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric",
     "unknown_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown"
 }
