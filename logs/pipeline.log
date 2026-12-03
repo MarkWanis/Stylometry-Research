@@ -8484,3 +8484,568 @@
 2026-09-20 21:04:24,846 - INFO - Processing file: data\input\F9.txt
 2026-09-20 21:04:24,858 - INFO - Split into 1 chunks
 2026-09-20 21:04:24,905 - INFO - Successfully processed data\input\F9.txt
+2026-12-02 18:24:04,674 - INFO - Using device: cuda
+2026-12-02 18:24:04,675 - INFO - Loading NLP models...
+2026-12-02 18:24:40,763 - INFO - Processing file: data\input\B1.1.10.txt
+2026-12-02 18:24:40,817 - INFO - Split into 11 chunks
+2026-12-02 18:24:42,233 - INFO - Successfully processed data\input\B1.1.10.txt
+2026-12-02 18:24:42,233 - INFO - Processing file: data\input\B1.1.15.txt
+2026-12-02 18:24:42,259 - INFO - Split into 8 chunks
+2026-12-02 18:24:42,846 - INFO - Successfully processed data\input\B1.1.15.txt
+2026-12-02 18:24:42,847 - INFO - Processing file: data\input\B1.1.17.txt
+2026-12-02 18:24:42,869 - INFO - Split into 8 chunks
+2026-12-02 18:24:43,428 - INFO - Successfully processed data\input\B1.1.17.txt
+2026-12-02 18:24:43,429 - INFO - Processing file: data\input\B1.1.18.4.txt
+2026-12-02 18:24:43,442 - INFO - Split into 2 chunks
+2026-12-02 18:24:43,544 - INFO - Successfully processed data\input\B1.1.18.4.txt
+2026-12-02 18:24:43,545 - INFO - Processing file: data\input\B1.1.29.txt
+2026-12-02 18:24:43,588 - INFO - Split into 9 chunks
+2026-12-02 18:24:44,244 - INFO - Successfully processed data\input\B1.1.29.txt
+2026-12-02 18:24:44,244 - INFO - Processing file: data\input\B1.1.3.txt
+2026-12-02 18:24:44,276 - INFO - Split into 9 chunks
+2026-12-02 18:24:44,841 - INFO - Successfully processed data\input\B1.1.3.txt
+2026-12-02 18:24:44,842 - INFO - Processing file: data\input\B1.1.32.txt
+2026-12-02 18:24:44,881 - INFO - Split into 9 chunks
+2026-12-02 18:24:45,505 - INFO - Successfully processed data\input\B1.1.32.txt
+2026-12-02 18:24:45,506 - INFO - Processing file: data\input\B1.1.34.txt
+2026-12-02 18:24:45,534 - INFO - Split into 8 chunks
+2026-12-02 18:24:46,101 - INFO - Successfully processed data\input\B1.1.34.txt
+2026-12-02 18:24:46,102 - INFO - Processing file: data\input\B1.1.40.txt
+2026-12-02 18:24:46,145 - INFO - Split into 15 chunks
+2026-12-02 18:24:47,171 - INFO - Successfully processed data\input\B1.1.40.txt
+2026-12-02 18:24:47,172 - INFO - Processing file: data\input\B1.1.6.txt
+2026-12-02 18:24:47,200 - INFO - Split into 7 chunks
+2026-12-02 18:24:47,683 - INFO - Successfully processed data\input\B1.1.6.txt
+2026-12-02 18:24:47,684 - INFO - Processing file: data\input\B1.1.7.txt
+2026-12-02 18:24:47,711 - INFO - Split into 7 chunks
+2026-12-02 18:24:48,188 - INFO - Successfully processed data\input\B1.1.7.txt
+2026-12-02 18:24:48,189 - INFO - Processing file: data\input\B1.2.16.txt
+2026-12-02 18:24:48,236 - INFO - Split into 12 chunks
+2026-12-02 18:24:49,094 - INFO - Successfully processed data\input\B1.2.16.txt
+2026-12-02 18:24:49,095 - INFO - Processing file: data\input\B1.2.21.txt
+2026-12-02 18:24:49,121 - INFO - Split into 5 chunks
+2026-12-02 18:24:49,446 - INFO - Successfully processed data\input\B1.2.21.txt
+2026-12-02 18:24:49,447 - INFO - Processing file: data\input\B1.2.22.txt
+2026-12-02 18:24:49,462 - INFO - Split into 2 chunks
+2026-12-02 18:24:49,598 - INFO - Successfully processed data\input\B1.2.22.txt
+2026-12-02 18:24:49,598 - INFO - Processing file: data\input\B1.2.23.txt
+2026-12-02 18:24:49,625 - INFO - Split into 4 chunks
+2026-12-02 18:24:49,891 - INFO - Successfully processed data\input\B1.2.23.txt
+2026-12-02 18:24:49,892 - INFO - Processing file: data\input\B1.2.25.txt
+2026-12-02 18:24:49,926 - INFO - Split into 11 chunks
+2026-12-02 18:24:50,704 - INFO - Successfully processed data\input\B1.2.25.txt
+2026-12-02 18:24:50,704 - INFO - Processing file: data\input\B1.2.28.txt
+2026-12-02 18:24:50,731 - INFO - Split into 8 chunks
+2026-12-02 18:24:51,274 - INFO - Successfully processed data\input\B1.2.28.txt
+2026-12-02 18:24:51,275 - INFO - Processing file: data\input\B1.2.35.txt
+2026-12-02 18:24:51,304 - INFO - Split into 6 chunks
+2026-12-02 18:24:51,708 - INFO - Successfully processed data\input\B1.2.35.txt
+2026-12-02 18:24:51,709 - INFO - Processing file: data\input\B1.2.36.txt
+2026-12-02 18:24:51,730 - INFO - Split into 6 chunks
+2026-12-02 18:24:52,126 - INFO - Successfully processed data\input\B1.2.36.txt
+2026-12-02 18:24:52,127 - INFO - Processing file: data\input\B1.2.7.txt
+2026-12-02 18:24:52,156 - INFO - Split into 7 chunks
+2026-12-02 18:24:52,627 - INFO - Successfully processed data\input\B1.2.7.txt
+2026-12-02 18:24:52,628 - INFO - Processing file: data\input\B1.2.8.txt
+2026-12-02 18:24:52,650 - INFO - Split into 7 chunks
+2026-12-02 18:24:53,129 - INFO - Successfully processed data\input\B1.2.8.txt
+2026-12-02 18:24:53,130 - INFO - Processing file: data\input\B1.3.27.txt
+2026-12-02 18:24:53,147 - INFO - Split into 4 chunks
+2026-12-02 18:24:53,436 - INFO - Successfully processed data\input\B1.3.27.txt
+2026-12-02 18:24:53,436 - INFO - Processing file: data\input\B1.3.28.txt
+2026-12-02 18:24:53,452 - INFO - Split into 4 chunks
+2026-12-02 18:24:53,702 - INFO - Successfully processed data\input\B1.3.28.txt
+2026-12-02 18:24:53,703 - INFO - Processing file: data\input\B1.3.33.txt
+2026-12-02 18:24:53,723 - INFO - Split into 8 chunks
+2026-12-02 18:24:54,281 - INFO - Successfully processed data\input\B1.3.33.txt
+2026-12-02 18:24:54,282 - INFO - Processing file: data\input\B1.4.15.txt
+2026-12-02 18:24:54,296 - INFO - Split into 5 chunks
+2026-12-02 18:24:54,620 - INFO - Successfully processed data\input\B1.4.15.txt
+2026-12-02 18:24:54,620 - INFO - Processing file: data\input\B1.4.24.txt
+2026-12-02 18:24:54,633 - INFO - Split into 5 chunks
+2026-12-02 18:24:54,985 - INFO - Successfully processed data\input\B1.4.24.txt
+2026-12-02 18:24:54,986 - INFO - Processing file: data\input\B1.4.30.txt
+2026-12-02 18:24:54,998 - INFO - Split into 3 chunks
+2026-12-02 18:24:55,171 - INFO - Successfully processed data\input\B1.4.30.txt
+2026-12-02 18:24:55,171 - INFO - Processing file: data\input\B1.4.9.txt
+2026-12-02 18:24:55,186 - INFO - Split into 4 chunks
+2026-12-02 18:24:55,447 - INFO - Successfully processed data\input\B1.4.9.txt
+2026-12-02 18:24:55,448 - INFO - Processing file: data\input\B1.5.1.txt
+2026-12-02 18:24:55,469 - INFO - Split into 12 chunks
+2026-12-02 18:24:56,297 - INFO - Successfully processed data\input\B1.5.1.txt
+2026-12-02 18:24:56,298 - INFO - Processing file: data\input\B1.5.13.txt
+2026-12-02 18:24:56,320 - INFO - Split into 11 chunks
+2026-12-02 18:24:57,132 - INFO - Successfully processed data\input\B1.5.13.txt
+2026-12-02 18:24:57,133 - INFO - Processing file: data\input\B1.5.4.txt
+2026-12-02 18:24:57,150 - INFO - Split into 4 chunks
+2026-12-02 18:24:57,436 - INFO - Successfully processed data\input\B1.5.4.txt
+2026-12-02 18:24:57,436 - INFO - Processing file: data\input\B1.5.9.txt
+2026-12-02 18:24:57,449 - INFO - Split into 3 chunks
+2026-12-02 18:24:57,631 - INFO - Successfully processed data\input\B1.5.9.txt
+2026-12-02 18:24:57,631 - INFO - Processing file: data\input\B1.8.1.1.txt
+2026-12-02 18:24:57,642 - INFO - Split into 2 chunks
+2026-12-02 18:24:57,746 - INFO - Successfully processed data\input\B1.8.1.1.txt
+2026-12-02 18:24:57,746 - INFO - Processing file: data\input\B1.8.3.txt
+2026-12-02 18:24:57,785 - INFO - Split into 16 chunks
+2026-12-02 18:24:58,969 - INFO - Successfully processed data\input\B1.8.3.txt
+2026-12-02 18:24:58,970 - INFO - Processing file: data\input\B1.8.4.3.txt
+2026-12-02 18:24:58,989 - INFO - Split into 8 chunks
+2026-12-02 18:24:59,556 - INFO - Successfully processed data\input\B1.8.4.3.txt
+2026-12-02 18:24:59,557 - INFO - Processing file: data\input\B1.8.6.txt
+2026-12-02 18:24:59,577 - INFO - Split into 7 chunks
+2026-12-02 18:25:00,050 - INFO - Successfully processed data\input\B1.8.6.txt
+2026-12-02 18:25:00,051 - INFO - Processing file: data\input\B1.9.2.txt
+2026-12-02 18:25:00,090 - INFO - Split into 21 chunks
+2026-12-02 18:25:01,595 - INFO - Successfully processed data\input\B1.9.2.txt
+2026-12-02 18:25:01,596 - INFO - Processing file: data\input\B15.1.38.txt
+2026-12-02 18:25:01,609 - INFO - Split into 2 chunks
+2026-12-02 18:25:01,723 - INFO - Successfully processed data\input\B15.1.38.txt
+2026-12-02 18:28:59,306 - INFO - Using device: cuda
+2026-12-02 18:28:59,307 - INFO - Loading NLP models...
+2026-12-02 18:29:11,539 - INFO - Processing file: data\input\A1.3.txt
+2026-12-02 18:29:11,607 - INFO - Split into 17 chunks
+2026-12-02 18:29:13,446 - INFO - Successfully processed data\input\A1.3.txt
+2026-12-02 18:29:13,447 - INFO - Processing file: data\input\A14.txt
+2026-12-02 18:29:13,466 - INFO - Split into 5 chunks
+2026-12-02 18:29:13,806 - INFO - Successfully processed data\input\A14.txt
+2026-12-02 18:29:13,807 - INFO - Processing file: data\input\A17.txt
+2026-12-02 18:29:13,830 - INFO - Split into 6 chunks
+2026-12-02 18:29:14,225 - INFO - Successfully processed data\input\A17.txt
+2026-12-02 18:29:14,226 - INFO - Processing file: data\input\A2.5.txt
+2026-12-02 18:29:14,253 - INFO - Split into 5 chunks
+2026-12-02 18:29:14,612 - INFO - Successfully processed data\input\A2.5.txt
+2026-12-02 18:29:14,614 - INFO - Processing file: data\input\A28.txt
+2026-12-02 18:29:14,630 - INFO - Split into 2 chunks
+2026-12-02 18:29:14,743 - INFO - Successfully processed data\input\A28.txt
+2026-12-02 18:29:14,744 - INFO - Processing file: data\input\A3.2.txt
+2026-12-02 18:29:14,795 - INFO - Split into 28 chunks
+2026-12-02 18:29:16,866 - INFO - Successfully processed data\input\A3.2.txt
+2026-12-02 18:29:16,867 - INFO - Processing file: data\input\A3.3.txt
+2026-12-02 18:29:16,883 - INFO - Split into 4 chunks
+2026-12-02 18:29:17,166 - INFO - Successfully processed data\input\A3.3.txt
+2026-12-02 18:29:17,167 - INFO - Processing file: data\input\A43.2.txt
+2026-12-02 18:29:17,181 - INFO - Split into 2 chunks
+2026-12-02 18:29:17,322 - INFO - Successfully processed data\input\A43.2.txt
+2026-12-02 18:29:17,323 - INFO - Processing file: data\input\A6.txt
+2026-12-02 18:29:17,368 - INFO - Split into 33 chunks
+2026-12-02 18:29:19,698 - INFO - Successfully processed data\input\A6.txt
+2026-12-02 18:29:19,699 - INFO - Processing file: data\input\B10.3.1.1.txt
+2026-12-02 18:29:19,769 - INFO - Split into 50 chunks
+2026-12-02 18:29:23,360 - INFO - Successfully processed data\input\B10.3.1.1.txt
+2026-12-02 18:29:23,361 - INFO - Processing file: data\input\B10.3.1.3.txt
+2026-12-02 18:29:23,380 - INFO - Split into 5 chunks
+2026-12-02 18:29:23,729 - INFO - Successfully processed data\input\B10.3.1.3.txt
+2026-12-02 18:29:23,730 - INFO - Processing file: data\input\B10.3.2.txt
+2026-12-02 18:29:23,743 - INFO - Split into 2 chunks
+2026-12-02 18:29:23,858 - INFO - Successfully processed data\input\B10.3.2.txt
+2026-12-02 18:29:23,859 - INFO - Processing file: data\input\B10.3.4.txt
+2026-12-02 18:29:23,928 - INFO - Split into 48 chunks
+2026-12-02 18:29:27,392 - INFO - Successfully processed data\input\B10.3.4.txt
+2026-12-02 18:29:27,393 - INFO - Processing file: data\input\B10.5.2.txt
+2026-12-02 18:29:27,408 - INFO - Split into 2 chunks
+2026-12-02 18:29:27,544 - INFO - Successfully processed data\input\B10.5.2.txt
+2026-12-02 18:29:27,544 - INFO - Processing file: data\input\B11.1.1.txt
+2026-12-02 18:29:27,581 - INFO - Split into 22 chunks
+2026-12-02 18:29:28,915 - INFO - Successfully processed data\input\B11.1.1.txt
+2026-12-02 18:29:28,915 - INFO - Processing file: data\input\B11.1.4.txt
+2026-12-02 18:29:28,934 - INFO - Split into 5 chunks
+2026-12-02 18:29:29,221 - INFO - Successfully processed data\input\B11.1.4.txt
+2026-12-02 18:29:29,222 - INFO - Processing file: data\input\B11.10.2.txt
+2026-12-02 18:29:29,232 - INFO - Split into 2 chunks
+2026-12-02 18:29:29,375 - INFO - Successfully processed data\input\B11.10.2.txt
+2026-12-02 18:29:29,377 - INFO - Processing file: data\input\B11.10.4.txt
+2026-12-02 18:29:29,408 - INFO - Split into 3 chunks
+2026-12-02 18:29:29,610 - INFO - Successfully processed data\input\B11.10.4.txt
+2026-12-02 18:29:29,611 - INFO - Processing file: data\input\B11.2.1.txt
+2026-12-02 18:29:29,628 - INFO - Split into 5 chunks
+2026-12-02 18:29:29,894 - INFO - Successfully processed data\input\B11.2.1.txt
+2026-12-02 18:29:29,894 - INFO - Processing file: data\input\B11.4.2.txt
+2026-12-02 18:29:29,918 - INFO - Split into 10 chunks
+2026-12-02 18:29:30,664 - INFO - Successfully processed data\input\B11.4.2.txt
+2026-12-02 18:29:30,666 - INFO - Processing file: data\input\B12.4.3.1.txt
+2026-12-02 18:29:30,695 - INFO - Split into 2 chunks
+2026-12-02 18:29:30,808 - INFO - Successfully processed data\input\B12.4.3.1.txt
+2026-12-02 18:29:30,808 - INFO - Processing file: data\input\B12.4.3.3.txt
+2026-12-02 18:29:30,822 - INFO - Split into 5 chunks
+2026-12-02 18:29:31,298 - INFO - Successfully processed data\input\B12.4.3.3.txt
+2026-12-02 18:29:31,301 - INFO - Processing file: data\input\B13.2.2.3.txt
+2026-12-02 18:29:31,357 - INFO - Split into 1 chunks
+2026-12-02 18:29:31,461 - INFO - Successfully processed data\input\B13.2.2.3.txt
+2026-12-02 18:29:31,462 - INFO - Processing file: data\input\B13.2.3.txt
+2026-12-02 18:29:31,494 - INFO - Split into 3 chunks
+2026-12-02 18:29:31,681 - INFO - Successfully processed data\input\B13.2.3.txt
+2026-12-02 18:29:31,682 - INFO - Processing file: data\input\B13.6.2.txt
+2026-12-02 18:29:31,704 - INFO - Split into 2 chunks
+2026-12-02 18:29:31,837 - INFO - Successfully processed data\input\B13.6.2.txt
+2026-12-02 18:29:31,838 - INFO - Processing file: data\input\B14.1.txt
+2026-12-02 18:29:31,873 - INFO - Split into 6 chunks
+2026-12-02 18:29:32,289 - INFO - Successfully processed data\input\B14.1.txt
+2026-12-02 18:29:32,290 - INFO - Processing file: data\input\B14.14.2.txt
+2026-12-02 18:29:32,313 - INFO - Split into 2 chunks
+2026-12-02 18:29:32,444 - INFO - Successfully processed data\input\B14.14.2.txt
+2026-12-02 18:29:32,445 - INFO - Processing file: data\input\B14.23.txt
+2026-12-02 18:29:32,466 - INFO - Split into 5 chunks
+2026-12-02 18:29:32,797 - INFO - Successfully processed data\input\B14.23.txt
+2026-12-02 18:29:32,798 - INFO - Processing file: data\input\B14.4.1.txt
+2026-12-02 18:29:32,808 - INFO - Split into 1 chunks
+2026-12-02 18:29:32,882 - INFO - Successfully processed data\input\B14.4.1.txt
+2026-12-02 18:29:32,883 - INFO - Processing file: data\input\B14.4.2.txt
+2026-12-02 18:29:32,895 - INFO - Split into 2 chunks
+2026-12-02 18:29:33,035 - INFO - Successfully processed data\input\B14.4.2.txt
+2026-12-02 18:29:33,035 - INFO - Processing file: data\input\B14.55.txt
+2026-12-02 18:29:33,048 - INFO - Split into 2 chunks
+2026-12-02 18:29:33,152 - INFO - Successfully processed data\input\B14.55.txt
+2026-12-02 18:29:33,153 - INFO - Processing file: data\input\B14.6.2.txt
+2026-12-02 18:29:33,165 - INFO - Split into 3 chunks
+2026-12-02 18:29:33,352 - INFO - Successfully processed data\input\B14.6.2.txt
+2026-12-02 18:29:33,353 - INFO - Processing file: data\input\B15.1.191.txt
+2026-12-02 18:29:33,378 - INFO - Split into 2 chunks
+2026-12-02 18:29:33,527 - INFO - Successfully processed data\input\B15.1.191.txt
+2026-12-02 18:29:33,527 - INFO - Processing file: data\input\B15.3.10.txt
+2026-12-02 18:29:33,542 - INFO - Split into 2 chunks
+2026-12-02 18:29:33,648 - INFO - Successfully processed data\input\B15.3.10.txt
+2026-12-02 18:29:33,650 - INFO - Processing file: data\input\B15.3.41.txt
+2026-12-02 18:29:33,661 - INFO - Split into 2 chunks
+2026-12-02 18:29:33,766 - INFO - Successfully processed data\input\B15.3.41.txt
+2026-12-02 18:29:33,767 - INFO - Processing file: data\input\B15.5.20.txt
+2026-12-02 18:29:33,778 - INFO - Split into 2 chunks
+2026-12-02 18:29:33,898 - INFO - Successfully processed data\input\B15.5.20.txt
+2026-12-02 18:29:33,898 - INFO - Processing file: data\input\B15.5.26.txt
+2026-12-02 18:29:33,922 - INFO - Split into 2 chunks
+2026-12-02 18:29:34,056 - INFO - Successfully processed data\input\B15.5.26.txt
+2026-12-02 18:29:34,057 - INFO - Processing file: data\input\B15.6.3.txt
+2026-12-02 18:29:34,076 - INFO - Split into 2 chunks
+2026-12-02 18:29:34,197 - INFO - Successfully processed data\input\B15.6.3.txt
+2026-12-02 18:29:34,198 - INFO - Processing file: data\input\B15.6.34.txt
+2026-12-02 18:29:34,217 - INFO - Split into 2 chunks
+2026-12-02 18:29:34,330 - INFO - Successfully processed data\input\B15.6.34.txt
+2026-12-02 18:29:34,331 - INFO - Processing file: data\input\B15.6.46.txt
+2026-12-02 18:29:34,345 - INFO - Split into 2 chunks
+2026-12-02 18:29:34,478 - INFO - Successfully processed data\input\B15.6.46.txt
+2026-12-02 18:29:34,479 - INFO - Processing file: data\input\B15.6.5.txt
+2026-12-02 18:29:34,502 - INFO - Split into 2 chunks
+2026-12-02 18:29:34,624 - INFO - Successfully processed data\input\B15.6.5.txt
+2026-12-02 18:29:34,625 - INFO - Processing file: data\input\B15.8.125.txt
+2026-12-02 18:29:34,638 - INFO - Split into 2 chunks
+2026-12-02 18:29:34,780 - INFO - Successfully processed data\input\B15.8.125.txt
+2026-12-02 18:29:34,781 - INFO - Processing file: data\input\B15.8.167.txt
+2026-12-02 18:29:34,792 - INFO - Split into 1 chunks
+2026-12-02 18:29:34,868 - INFO - Successfully processed data\input\B15.8.167.txt
+2026-12-02 18:29:34,869 - INFO - Processing file: data\input\B15.8.17.txt
+2026-12-02 18:29:34,880 - INFO - Split into 2 chunks
+2026-12-02 18:29:35,010 - INFO - Successfully processed data\input\B15.8.17.txt
+2026-12-02 18:29:35,011 - INFO - Processing file: data\input\B15.8.182.txt
+2026-12-02 18:29:35,042 - INFO - Split into 2 chunks
+2026-12-02 18:29:35,172 - INFO - Successfully processed data\input\B15.8.182.txt
+2026-12-02 18:29:35,173 - INFO - Processing file: data\input\B15.8.226.txt
+2026-12-02 18:29:35,195 - INFO - Split into 2 chunks
+2026-12-02 18:29:35,332 - INFO - Successfully processed data\input\B15.8.226.txt
+2026-12-02 18:29:35,334 - INFO - Processing file: data\input\B15.8.242.txt
+2026-12-02 18:29:35,357 - INFO - Split into 2 chunks
+2026-12-02 18:29:35,484 - INFO - Successfully processed data\input\B15.8.242.txt
+2026-12-02 18:29:35,485 - INFO - Processing file: data\input\B15.8.272.txt
+2026-12-02 18:29:35,508 - INFO - Split into 2 chunks
+2026-12-02 18:29:35,633 - INFO - Successfully processed data\input\B15.8.272.txt
+2026-12-02 18:29:35,634 - INFO - Processing file: data\input\B15.8.289.txt
+2026-12-02 18:29:35,653 - INFO - Split into 3 chunks
+2026-12-02 18:29:35,843 - INFO - Successfully processed data\input\B15.8.289.txt
+2026-12-02 18:29:35,843 - INFO - Processing file: data\input\B15.8.401.txt
+2026-12-02 18:29:35,862 - INFO - Split into 5 chunks
+2026-12-02 18:29:36,192 - INFO - Successfully processed data\input\B15.8.401.txt
+2026-12-02 18:29:36,192 - INFO - Processing file: data\input\B15.8.426.txt
+2026-12-02 18:29:36,207 - INFO - Split into 2 chunks
+2026-12-02 18:29:36,309 - INFO - Successfully processed data\input\B15.8.426.txt
+2026-12-02 18:29:36,309 - INFO - Processing file: data\input\B15.8.428.txt
+2026-12-02 18:29:36,321 - INFO - Split into 3 chunks
+2026-12-02 18:29:36,509 - INFO - Successfully processed data\input\B15.8.428.txt
+2026-12-02 18:29:36,510 - INFO - Processing file: data\input\B15.8.435.txt
+2026-12-02 18:29:36,523 - INFO - Split into 1 chunks
+2026-12-02 18:29:36,598 - INFO - Successfully processed data\input\B15.8.435.txt
+2026-12-02 18:29:36,598 - INFO - Processing file: data\input\B15.8.466.txt
+2026-12-02 18:29:36,609 - INFO - Split into 2 chunks
+2026-12-02 18:29:36,709 - INFO - Successfully processed data\input\B15.8.466.txt
+2026-12-02 18:29:36,709 - INFO - Processing file: data\input\B15.8.50.txt
+2026-12-02 18:29:36,719 - INFO - Split into 3 chunks
+2026-12-02 18:29:36,906 - INFO - Successfully processed data\input\B15.8.50.txt
+2026-12-02 18:29:36,907 - INFO - Processing file: data\input\B15.8.505.txt
+2026-12-02 18:29:36,920 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,050 - INFO - Successfully processed data\input\B15.8.505.txt
+2026-12-02 18:29:37,050 - INFO - Processing file: data\input\B15.8.506.txt
+2026-12-02 18:29:37,063 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,173 - INFO - Successfully processed data\input\B15.8.506.txt
+2026-12-02 18:29:37,174 - INFO - Processing file: data\input\B15.8.510.txt
+2026-12-02 18:29:37,188 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,287 - INFO - Successfully processed data\input\B15.8.510.txt
+2026-12-02 18:29:37,288 - INFO - Processing file: data\input\B15.8.589.txt
+2026-12-02 18:29:37,302 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,400 - INFO - Successfully processed data\input\B15.8.589.txt
+2026-12-02 18:29:37,401 - INFO - Processing file: data\input\B15.8.626.txt
+2026-12-02 18:29:37,413 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,518 - INFO - Successfully processed data\input\B15.8.626.txt
+2026-12-02 18:29:37,519 - INFO - Processing file: data\input\B16.2.2.txt
+2026-12-02 18:29:37,535 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,650 - INFO - Successfully processed data\input\B16.2.2.txt
+2026-12-02 18:29:37,651 - INFO - Processing file: data\input\B16.4.txt
+2026-12-02 18:29:37,663 - INFO - Split into 2 chunks
+2026-12-02 18:29:37,769 - INFO - Successfully processed data\input\B16.4.txt
+2026-12-02 18:29:37,770 - INFO - Processing file: data\input\B17.8.txt
+2026-12-02 18:29:37,854 - INFO - Split into 68 chunks
+2026-12-02 18:29:42,863 - INFO - Successfully processed data\input\B17.8.txt
+2026-12-02 18:29:42,864 - INFO - Processing file: data\input\B18.3.txt
+2026-12-02 18:29:42,877 - INFO - Split into 2 chunks
+2026-12-02 18:29:43,011 - INFO - Successfully processed data\input\B18.3.txt
+2026-12-02 18:29:43,012 - INFO - Processing file: data\input\B2.1.3.txt
+2026-12-02 18:29:43,026 - INFO - Split into 3 chunks
+2026-12-02 18:29:43,225 - INFO - Successfully processed data\input\B2.1.3.txt
+2026-12-02 18:29:43,226 - INFO - Processing file: data\input\B2.1.5.txt
+2026-12-02 18:29:43,239 - INFO - Split into 4 chunks
+2026-12-02 18:29:43,497 - INFO - Successfully processed data\input\B2.1.5.txt
+2026-12-02 18:29:43,497 - INFO - Processing file: data\input\B2.3.5.txt
+2026-12-02 18:29:43,524 - INFO - Split into 2 chunks
+2026-12-02 18:29:43,689 - INFO - Successfully processed data\input\B2.3.5.txt
+2026-12-02 18:29:43,690 - INFO - Processing file: data\input\B20.3.1.txt
+2026-12-02 18:29:43,709 - INFO - Split into 2 chunks
+2026-12-02 18:29:43,830 - INFO - Successfully processed data\input\B20.3.1.txt
+2026-12-02 18:29:43,830 - INFO - Processing file: data\input\B21.1.1.1.txt
+2026-12-02 18:29:43,869 - INFO - Split into 20 chunks
+2026-12-02 18:29:45,407 - INFO - Successfully processed data\input\B21.1.1.1.txt
+2026-12-02 18:29:45,408 - INFO - Processing file: data\input\B22.2.txt
+2026-12-02 18:29:45,429 - INFO - Split into 7 chunks
+2026-12-02 18:29:45,955 - INFO - Successfully processed data\input\B22.2.txt
+2026-12-02 18:29:45,956 - INFO - Processing file: data\input\B3.2.11.4.txt
+2026-12-02 18:29:45,976 - INFO - Split into 7 chunks
+2026-12-02 18:29:46,451 - INFO - Successfully processed data\input\B3.2.11.4.txt
+2026-12-02 18:29:46,452 - INFO - Processing file: data\input\B3.2.21.txt
+2026-12-02 18:29:46,475 - INFO - Split into 9 chunks
+2026-12-02 18:29:47,110 - INFO - Successfully processed data\input\B3.2.21.txt
+2026-12-02 18:29:47,111 - INFO - Processing file: data\input\B3.2.25.txt
+2026-12-02 18:29:47,135 - INFO - Split into 11 chunks
+2026-12-02 18:29:47,910 - INFO - Successfully processed data\input\B3.2.25.txt
+2026-12-02 18:29:47,911 - INFO - Processing file: data\input\B3.2.30.txt
+2026-12-02 18:29:47,929 - INFO - Split into 5 chunks
+2026-12-02 18:29:48,285 - INFO - Successfully processed data\input\B3.2.30.txt
+2026-12-02 18:29:48,286 - INFO - Processing file: data\input\B3.2.32.txt
+2026-12-02 18:29:48,304 - INFO - Split into 5 chunks
+2026-12-02 18:29:48,674 - INFO - Successfully processed data\input\B3.2.32.txt
+2026-12-02 18:29:48,674 - INFO - Processing file: data\input\B3.2.33.txt
+2026-12-02 18:29:48,707 - INFO - Split into 7 chunks
+2026-12-02 18:29:49,223 - INFO - Successfully processed data\input\B3.2.33.txt
+2026-12-02 18:29:49,224 - INFO - Processing file: data\input\B3.2.36.txt
+2026-12-02 18:29:49,256 - INFO - Split into 3 chunks
+2026-12-02 18:29:49,502 - INFO - Successfully processed data\input\B3.2.36.txt
+2026-12-02 18:29:49,504 - INFO - Processing file: data\input\B3.2.4.txt
+2026-12-02 18:29:49,541 - INFO - Split into 6 chunks
+2026-12-02 18:29:50,039 - INFO - Successfully processed data\input\B3.2.4.txt
+2026-12-02 18:29:50,040 - INFO - Processing file: data\input\B3.2.47.txt
+2026-12-02 18:29:50,067 - INFO - Split into 4 chunks
+2026-12-02 18:29:50,352 - INFO - Successfully processed data\input\B3.2.47.txt
+2026-12-02 18:29:50,353 - INFO - Processing file: data\input\B3.2.5.txt
+2026-12-02 18:29:50,376 - INFO - Split into 3 chunks
+2026-12-02 18:29:50,593 - INFO - Successfully processed data\input\B3.2.5.txt
+2026-12-02 18:29:50,595 - INFO - Processing file: data\input\B3.2.50.txt
+2026-12-02 18:29:50,621 - INFO - Split into 3 chunks
+2026-12-02 18:29:50,937 - INFO - Successfully processed data\input\B3.2.50.txt
+2026-12-02 18:29:50,938 - INFO - Processing file: data\input\B3.3.10.txt
+2026-12-02 18:29:50,967 - INFO - Split into 5 chunks
+2026-12-02 18:29:51,349 - INFO - Successfully processed data\input\B3.3.10.txt
+2026-12-02 18:29:51,350 - INFO - Processing file: data\input\B3.3.20.txt
+2026-12-02 18:29:51,392 - INFO - Split into 15 chunks
+2026-12-02 18:29:52,542 - INFO - Successfully processed data\input\B3.3.20.txt
+2026-12-02 18:29:52,543 - INFO - Processing file: data\input\B3.3.26.txt
+2026-12-02 18:29:52,565 - INFO - Split into 4 chunks
+2026-12-02 18:29:52,825 - INFO - Successfully processed data\input\B3.3.26.txt
+2026-12-02 18:29:52,825 - INFO - Processing file: data\input\B3.3.30.txt
+2026-12-02 18:29:52,862 - INFO - Split into 19 chunks
+2026-12-02 18:29:54,336 - INFO - Successfully processed data\input\B3.3.30.txt
+2026-12-02 18:29:54,337 - INFO - Processing file: data\input\B3.3.35.txt
+2026-12-02 18:29:54,373 - INFO - Split into 18 chunks
+2026-12-02 18:29:55,617 - INFO - Successfully processed data\input\B3.3.35.txt
+2026-12-02 18:29:55,620 - INFO - Processing file: data\input\B3.3.4.txt
+2026-12-02 18:29:55,648 - INFO - Split into 4 chunks
+2026-12-02 18:29:55,976 - INFO - Successfully processed data\input\B3.3.4.txt
+2026-12-02 18:29:55,977 - INFO - Processing file: data\input\B3.3.8.txt
+2026-12-02 18:29:56,028 - INFO - Split into 17 chunks
+2026-12-02 18:29:57,325 - INFO - Successfully processed data\input\B3.3.8.txt
+2026-12-02 18:29:57,326 - INFO - Processing file: data\input\B3.4.12.1.txt
+2026-12-02 18:29:57,342 - INFO - Split into 5 chunks
+2026-12-02 18:29:57,695 - INFO - Successfully processed data\input\B3.4.12.1.txt
+2026-12-02 18:29:57,696 - INFO - Processing file: data\input\B3.4.17.2.txt
+2026-12-02 18:29:57,715 - INFO - Split into 3 chunks
+2026-12-02 18:29:57,953 - INFO - Successfully processed data\input\B3.4.17.2.txt
+2026-12-02 18:29:57,954 - INFO - Processing file: data\input\B3.4.20.txt
+2026-12-02 18:29:57,982 - INFO - Split into 5 chunks
+2026-12-02 18:29:58,361 - INFO - Successfully processed data\input\B3.4.20.txt
+2026-12-02 18:29:58,366 - INFO - Processing file: data\input\B3.4.27.txt
+2026-12-02 18:29:58,412 - INFO - Split into 8 chunks
+2026-12-02 18:29:59,035 - INFO - Successfully processed data\input\B3.4.27.txt
+2026-12-02 18:29:59,037 - INFO - Processing file: data\input\B3.4.34.txt
+2026-12-02 18:29:59,075 - INFO - Split into 9 chunks
+2026-12-02 18:29:59,776 - INFO - Successfully processed data\input\B3.4.34.txt
+2026-12-02 18:29:59,778 - INFO - Processing file: data\input\B3.4.35.1.txt
+2026-12-02 18:29:59,823 - INFO - Split into 8 chunks
+2026-12-02 18:30:00,465 - INFO - Successfully processed data\input\B3.4.35.1.txt
+2026-12-02 18:30:00,466 - INFO - Processing file: data\input\B3.4.5.5.txt
+2026-12-02 18:30:00,498 - INFO - Split into 2 chunks
+2026-12-02 18:30:00,642 - INFO - Successfully processed data\input\B3.4.5.5.txt
+2026-12-02 18:30:00,644 - INFO - Processing file: data\input\B3.4.54.txt
+2026-12-02 18:30:00,670 - INFO - Split into 3 chunks
+2026-12-02 18:30:00,883 - INFO - Successfully processed data\input\B3.4.54.txt
+2026-12-02 18:30:00,885 - INFO - Processing file: data\input\B3.4.58.txt
+2026-12-02 18:30:00,915 - INFO - Split into 2 chunks
+2026-12-02 18:30:01,085 - INFO - Successfully processed data\input\B3.4.58.txt
+2026-12-02 18:30:01,087 - INFO - Processing file: data\input\B3.5.10.txt
+2026-12-02 18:30:01,112 - INFO - Split into 2 chunks
+2026-12-02 18:30:01,244 - INFO - Successfully processed data\input\B3.5.10.txt
+2026-12-02 18:30:01,245 - INFO - Processing file: data\input\B4.2.txt
+2026-12-02 18:30:01,277 - INFO - Split into 4 chunks
+2026-12-02 18:30:01,599 - INFO - Successfully processed data\input\B4.2.txt
+2026-12-02 18:30:01,602 - INFO - Processing file: data\input\B8.1.4.1.txt
+2026-12-02 18:30:01,786 - INFO - Split into 82 chunks
+2026-12-02 18:30:08,383 - INFO - Successfully processed data\input\B8.1.4.1.txt
+2026-12-02 18:30:08,385 - INFO - Processing file: data\input\B8.1.4.7.txt
+2026-12-02 18:30:08,419 - INFO - Split into 2 chunks
+2026-12-02 18:30:08,579 - INFO - Successfully processed data\input\B8.1.4.7.txt
+2026-12-02 18:30:08,580 - INFO - Processing file: data\input\B8.1.7.1.txt
+2026-12-02 18:30:08,597 - INFO - Split into 4 chunks
+2026-12-02 18:30:08,906 - INFO - Successfully processed data\input\B8.1.7.1.txt
+2026-12-02 18:30:08,907 - INFO - Processing file: data\input\B8.1.7.3.txt
+2026-12-02 18:30:08,922 - INFO - Split into 2 chunks
+2026-12-02 18:30:09,080 - INFO - Successfully processed data\input\B8.1.7.3.txt
+2026-12-02 18:30:09,082 - INFO - Processing file: data\input\B8.1.9.txt
+2026-12-02 18:30:09,153 - INFO - Split into 4 chunks
+2026-12-02 18:30:09,488 - INFO - Successfully processed data\input\B8.1.9.txt
+2026-12-02 18:30:09,489 - INFO - Processing file: data\input\B8.2.2.txt
+2026-12-02 18:30:09,532 - INFO - Split into 9 chunks
+2026-12-02 18:30:10,228 - INFO - Successfully processed data\input\B8.2.2.txt
+2026-12-02 18:30:10,229 - INFO - Processing file: data\input\B8.4.3.4.txt
+2026-12-02 18:30:10,337 - INFO - Split into 64 chunks
+2026-12-02 18:30:15,475 - INFO - Successfully processed data\input\B8.4.3.4.txt
+2026-12-02 18:30:15,476 - INFO - Processing file: data\input\B8.5.3.1.txt
+2026-12-02 18:30:15,550 - INFO - Split into 16 chunks
+2026-12-02 18:30:16,833 - INFO - Successfully processed data\input\B8.5.3.1.txt
+2026-12-02 18:30:16,835 - INFO - Processing file: data\input\B8.5.3.3.txt
+2026-12-02 18:30:16,869 - INFO - Split into 5 chunks
+2026-12-02 18:30:17,255 - INFO - Successfully processed data\input\B8.5.3.3.txt
+2026-12-02 18:30:17,256 - INFO - Processing file: data\input\B9.2.1.txt
+2026-12-02 18:30:17,289 - INFO - Split into 5 chunks
+2026-12-02 18:30:17,711 - INFO - Successfully processed data\input\B9.2.1.txt
+2026-12-02 18:30:17,712 - INFO - Processing file: data\input\B9.2.3.txt
+2026-12-02 18:30:17,765 - INFO - Split into 16 chunks
+2026-12-02 18:30:19,026 - INFO - Successfully processed data\input\B9.2.3.txt
+2026-12-02 18:30:19,027 - INFO - Processing file: data\input\B9.3.1.txt
+2026-12-02 18:30:19,058 - INFO - Split into 4 chunks
+2026-12-02 18:30:19,339 - INFO - Successfully processed data\input\B9.3.1.txt
+2026-12-02 18:30:19,340 - INFO - Processing file: data\input\B9.3.2.txt
+2026-12-02 18:30:19,611 - INFO - Split into 149 chunks
+2026-12-02 18:30:31,432 - INFO - Successfully processed data\input\B9.3.2.txt
+2026-12-02 18:30:31,434 - INFO - Processing file: data\input\B9.5.10.2.txt
+2026-12-02 18:30:31,515 - INFO - Split into 28 chunks
+2026-12-02 18:30:33,819 - INFO - Successfully processed data\input\B9.5.10.2.txt
+2026-12-02 18:30:33,820 - INFO - Processing file: data\input\B9.5.3.txt
+2026-12-02 18:30:33,837 - INFO - Split into 2 chunks
+2026-12-02 18:30:33,944 - INFO - Successfully processed data\input\B9.5.3.txt
+2026-12-02 18:30:33,945 - INFO - Processing file: data\input\B9.5.4.txt
+2026-12-02 18:30:34,007 - INFO - Split into 50 chunks
+2026-12-02 18:30:37,717 - INFO - Successfully processed data\input\B9.5.4.txt
+2026-12-02 18:30:37,718 - INFO - Processing file: data\input\B9.5.8.1.txt
+2026-12-02 18:30:37,732 - INFO - Split into 2 chunks
+2026-12-02 18:30:37,858 - INFO - Successfully processed data\input\B9.5.8.1.txt
+2026-12-02 18:30:37,859 - INFO - Processing file: data\input\B9.5.8.2.txt
+2026-12-02 18:30:37,916 - INFO - Split into 39 chunks
+2026-12-02 18:30:40,915 - INFO - Successfully processed data\input\B9.5.8.2.txt
+2026-12-02 18:30:40,916 - INFO - Processing file: data\input\B9.6.3.txt
+2026-12-02 18:30:40,985 - INFO - Split into 32 chunks
+2026-12-02 18:30:43,477 - INFO - Successfully processed data\input\B9.6.3.txt
+2026-12-02 18:30:43,478 - INFO - Processing file: data\input\B9.7.2.txt
+2026-12-02 18:30:43,497 - INFO - Split into 3 chunks
+2026-12-02 18:30:43,705 - INFO - Successfully processed data\input\B9.7.2.txt
+2026-12-02 18:30:43,706 - INFO - Processing file: data\input\B9.7.3.txt
+2026-12-02 18:30:43,719 - INFO - Split into 2 chunks
+2026-12-02 18:30:43,834 - INFO - Successfully processed data\input\B9.7.3.txt
+2026-12-02 18:30:43,835 - INFO - Processing file: data\input\B9.9.2.txt
+2026-12-02 18:30:43,849 - INFO - Split into 3 chunks
+2026-12-02 18:30:44,037 - INFO - Successfully processed data\input\B9.9.2.txt
+2026-12-02 18:30:44,038 - INFO - Processing file: data\input\C11.12.txt
+2026-12-02 18:30:44,094 - INFO - Split into 18 chunks
+2026-12-02 18:30:45,447 - INFO - Successfully processed data\input\C11.12.txt
+2026-12-02 18:30:45,448 - INFO - Processing file: data\input\C21.2.txt
+2026-12-02 18:30:45,479 - INFO - Split into 12 chunks
+2026-12-02 18:30:46,353 - INFO - Successfully processed data\input\C21.2.txt
+2026-12-02 18:30:46,353 - INFO - Processing file: data\input\C21.3.txt
+2026-12-02 18:30:46,378 - INFO - Split into 6 chunks
+2026-12-02 18:30:46,825 - INFO - Successfully processed data\input\C21.3.txt
+2026-12-02 18:30:46,826 - INFO - Processing file: data\input\C21.5.txt
+2026-12-02 18:30:46,843 - INFO - Split into 4 chunks
+2026-12-02 18:30:47,119 - INFO - Successfully processed data\input\C21.5.txt
+2026-12-02 18:30:47,119 - INFO - Processing file: data\input\C31.13.1.txt
+2026-12-02 18:30:47,367 - INFO - Split into 125 chunks
+2026-12-02 18:30:56,830 - INFO - Successfully processed data\input\C31.13.1.txt
+2026-12-02 18:30:56,831 - INFO - Processing file: data\input\C31.2.3.1.txt
+2026-12-02 18:30:56,848 - INFO - Split into 4 chunks
+2026-12-02 18:30:57,105 - INFO - Successfully processed data\input\C31.2.3.1.txt
+2026-12-02 18:30:57,106 - INFO - Processing file: data\input\C31.7.3.txt
+2026-12-02 18:30:57,122 - INFO - Split into 4 chunks
+2026-12-02 18:30:57,383 - INFO - Successfully processed data\input\C31.7.3.txt
+2026-12-02 18:30:57,384 - INFO - Processing file: data\input\C31.9.txt
+2026-12-02 18:30:57,405 - INFO - Split into 7 chunks
+2026-12-02 18:30:57,917 - INFO - Successfully processed data\input\C31.9.txt
+2026-12-02 18:30:57,918 - INFO - Processing file: data\input\C33.1.txt
+2026-12-02 18:30:57,932 - INFO - Split into 1 chunks
+2026-12-02 18:30:58,010 - INFO - Successfully processed data\input\C33.1.txt
+2026-12-02 18:30:58,011 - INFO - Processing file: data\input\C47.1.txt
+2026-12-02 18:30:58,028 - INFO - Split into 3 chunks
+2026-12-02 18:30:58,223 - INFO - Successfully processed data\input\C47.1.txt
+2026-12-02 18:30:58,223 - INFO - Processing file: data\input\C5.txt
+2026-12-02 18:30:58,243 - INFO - Split into 5 chunks
+2026-12-02 18:30:58,594 - INFO - Successfully processed data\input\C5.txt
+2026-12-02 18:30:58,595 - INFO - Processing file: data\input\C7.10.txt
+2026-12-02 18:30:58,832 - INFO - Split into 178 chunks
+2026-12-02 18:31:12,542 - INFO - Successfully processed data\input\C7.10.txt
+2026-12-02 18:31:12,543 - INFO - Processing file: data\input\C7.3.txt
+2026-12-02 18:31:12,776 - INFO - Split into 181 chunks
+2026-12-02 18:31:26,315 - INFO - Successfully processed data\input\C7.3.txt
+2026-12-02 18:31:26,316 - INFO - Processing file: data\input\C7.9.txt
+2026-12-02 18:31:26,550 - INFO - Split into 176 chunks
+2026-12-02 18:31:39,709 - INFO - Successfully processed data\input\C7.9.txt
+2026-12-02 18:31:39,711 - INFO - Processing file: data\input\C70.2.txt
+2026-12-02 18:31:39,730 - INFO - Split into 2 chunks
+2026-12-02 18:31:39,832 - INFO - Successfully processed data\input\C70.2.txt
+2026-12-02 18:31:39,833 - INFO - Processing file: data\input\C8.1.3.txt
+2026-12-02 18:31:39,946 - INFO - Split into 79 chunks
+2026-12-02 18:31:45,840 - INFO - Successfully processed data\input\C8.1.3.txt
+2026-12-02 18:31:45,841 - INFO - Processing file: data\input\C8.2.3.txt
+2026-12-02 18:31:45,936 - INFO - Split into 61 chunks
+2026-12-02 18:31:50,508 - INFO - Successfully processed data\input\C8.2.3.txt
+2026-12-02 18:31:50,508 - INFO - Processing file: data\input\C94.4.2.txt
+2026-12-02 18:31:50,525 - INFO - Split into 2 chunks
+2026-12-02 18:31:50,649 - INFO - Successfully processed data\input\C94.4.2.txt
+2026-12-02 18:31:50,650 - INFO - Processing file: data\input\C94.6.txt
+2026-12-02 18:31:50,666 - INFO - Split into 2 chunks
+2026-12-02 18:31:50,777 - INFO - Successfully processed data\input\C94.6.txt
+2026-12-02 18:31:50,778 - INFO - Processing file: data\input\C97.2.3.txt
+2026-12-02 18:31:50,796 - INFO - Split into 2 chunks
+2026-12-02 18:31:50,929 - INFO - Successfully processed data\input\C97.2.3.txt
+2026-12-02 18:31:50,929 - INFO - Processing file: data\input\D1.1.txt
+2026-12-02 18:31:50,944 - INFO - Split into 3 chunks
+2026-12-02 18:31:51,132 - INFO - Successfully processed data\input\D1.1.txt
+2026-12-02 18:31:51,132 - INFO - Processing file: data\input\D1.4.txt
+2026-12-02 18:31:51,185 - INFO - Split into 28 chunks
+2026-12-02 18:31:53,278 - INFO - Successfully processed data\input\D1.4.txt
+2026-12-02 18:31:53,279 - INFO - Processing file: data\input\D1.6.txt
+2026-12-02 18:31:53,323 - INFO - Split into 17 chunks
+2026-12-02 18:31:54,605 - INFO - Successfully processed data\input\D1.6.txt
+2026-12-02 18:31:54,605 - INFO - Processing file: data\input\D15.txt
+2026-12-02 18:31:54,618 - INFO - Split into 1 chunks
+2026-12-02 18:31:54,696 - INFO - Successfully processed data\input\D15.txt
+2026-12-02 18:31:54,696 - INFO - Processing file: data\input\D16.3.txt
+2026-12-02 18:31:54,718 - INFO - Split into 5 chunks
+2026-12-02 18:31:55,008 - INFO - Successfully processed data\input\D16.3.txt
+2026-12-02 18:31:55,009 - INFO - Processing file: data\input\D21.txt
+2026-12-02 18:31:55,024 - INFO - Split into 2 chunks
+2026-12-02 18:31:55,143 - INFO - Successfully processed data\input\D21.txt
+2026-12-02 18:31:55,144 - INFO - Processing file: data\input\D26.txt
+2026-12-02 18:31:55,178 - INFO - Split into 7 chunks
+2026-12-02 18:31:55,660 - INFO - Successfully processed data\input\D26.txt
+2026-12-02 18:31:55,661 - INFO - Processing file: data\input\D57.txt
+2026-12-02 18:31:55,675 - INFO - Split into 1 chunks
+2026-12-02 18:31:55,752 - INFO - Successfully processed data\input\D57.txt
