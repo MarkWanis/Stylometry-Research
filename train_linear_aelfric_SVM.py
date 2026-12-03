@@ -233,7 +233,7 @@ def predict_model(model, x_new: np.ndarray, a_train_embeddings: np.ndarray = Non
     for test_emb in tqdm(x_new, desc="Predicting"):
         pred = predict_single_embedding(model, test_emb, a_train_embeddings, random_seed=random_seed)
         preds.append(pred)
-    return preds
+    return np.array(preds)
     
 """
 Predicts the class (+1 for Aelfric, 0 for Unknown) for a single embedding by pairing it with a sample of Aelfric embeddings and averaging the model's scores.
@@ -452,8 +452,25 @@ def main():
         # Find and print accuracies
         y_pred = predict_model(model, x_test, a_train_embeddings, random_seed=config["random_seed"])
 
-        acc_overall = accuracy(y_test, y_pred)
-        class_acc = class_accuracy(y_test, y_pred)
+        aelfric_mask = (y_test == 1)
+        unknown_mask = (y_test == 0)
+
+        acc_overall = accuracy_score(y_test, y_pred)
+
+        aelfric_accuracy = accuracy_score(
+            y_test[aelfric_mask],
+            y_pred[aelfric_mask]
+        )
+
+        unknown_accuracy = accuracy_score(
+            y_test[unknown_mask],
+            y_pred[unknown_mask]
+        )
+
+        class_acc = {
+            'Aelfric': aelfric_accuracy,
+            'Unknown': unknown_accuracy
+        }
 
         #log_test_data(model, x_train, y_train, x_test, y_test, a_train_embeddings, y_pred, acc_overall, class_acc,random_seed=config["random_seed"])
 
