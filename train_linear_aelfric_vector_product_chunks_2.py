@@ -179,7 +179,7 @@ def load_embeddings(results_dir: str, max_num_of_texts: int = 500, details: bool
 
 """
 Splits the TEXT IDs into training and testing texts. Only IDs are split, never embeddings or chunks,
-so every chunk of a text lands on the same side as its text.
+so every chunk of a text lands on the same test or train side as its text.
 
 If config["split_file"] exists, the saved split is reused exactly (same texts, same order).
 Otherwise the IDs are split with train_test_split (stratified by label) and, if export_split is on, saved.
@@ -592,11 +592,15 @@ def text_level_predictions(scores: np.ndarray, labels: list, parents: list, thre
 
 
 """
-Logs overall, Aelfric, and Unknown accuracy under a heading. Returns (overall accuracy, class accuracies).
+Logs overall, Aelfric, and Unknown accuracy under a heading, then the predicted and actual counts of each class.
+Returns (overall accuracy, class accuracies).
 """
 def report_accuracy(logger, heading: str, y_true: list, y_pred: list) -> tuple[float, dict]:
     acc, cls = accuracy(y_true, y_pred), class_accuracy(y_true, y_pred)
+    y_true, y_pred = np.array(y_true), np.array(y_pred)
     logger.info(f"{heading}: overall {acc*100:.2f}% | Aelfric {cls['Aelfric']*100:.2f}% | Unknown {cls['Unknown']*100:.2f}% ({len(y_true)} items)")
+    logger.info(f"    predicted Aelfric {int(np.sum(y_pred == 1))}, Unknown {int(np.sum(y_pred == 0))} | "
+                f"actual Aelfric {int(np.sum(y_true == 1))}, Unknown {int(np.sum(y_true == 0))}")
     return acc, cls
 
 
@@ -858,17 +862,19 @@ def save_model(config, model, path):
         "model_state_dict": model.state_dict(),
         "config": config,
         # Library versions, so differences between machines can be traced
-        "versions": {"python": sys.version.split()[0], "torch": torch.__version__,
+        "versions": {"python": sys.version.split()[0], "torch": str(torch.__version__),
                      "numpy": np.__version__, "scikit-learn": sklearn.__version__}
     }, path)
-    print(f"Model saved to {path}") 
+    print(f"Model saved to {path}")
 
 
 """
 Load the config and model from a file
 """
 def load_model(path):
-    checkpoint = torch.load(path, map_location=device)
+     # Checkpoints saved before the str() fix in save_model hold a TorchVersion object; allow just that class
+    with torch.serialization.safe_globals([torch.torch_version.TorchVersion]):
+        checkpoint = torch.load(path, map_location=device)
     config = checkpoint["config"]
     model = LinearBinaryModel(input_dim=config["input_dim"], hidden_dim=config["hidden_dim"], dropout_rate=config["dropout_rate"]).to(device)
     model.load_state_dict(checkpoint["model_state_dict"])
@@ -892,9 +898,11 @@ def main():
 
     if model_loaded:
         # Must be a checkpoint trained with this file's np.multiply pairs (input_dim 1024).
-        # The old concatenation checkpoints (input_dim 2048) won't work with this model
-        model_path = "models/<your product checkpoint>.pth"
+        # The old concatenation checkpoints (input_dim 2048) won't work with this model so you have to do linear_model_chunks .pth files
+        model_path = "models/linear_model_chunks (88_89_87) (11_29_2026 23-23).pth"  
         config, model = load_model(model_path)
+
+
         config.setdefault("threshold", 0.5)    # older checkpoints have no threshold; use the one from your sheet
         config.setdefault("split_file", None)  # older checkpoints have no split file; set one to use the original test set
 
@@ -905,7 +913,25 @@ def main():
 
         pred_name = Path(model_path).stem
         evaluate(model, config, x_test, y_test, parents_test, a_train_embeddings, logger, chunks=bool(config.get("train_on_chunks")),
-                 info_test=info_test, csv_path=f"data/predictions/{pred_name}.csv")
+                    info_test=info_test, csv_path=f"data/predictions/{pred_name}.csv")
+
+
+            # ---- NEW: threshold sweep on this one model ----
+            # Chunk level (with ROC AUC), then text level (mean of chunk scores per text)
+            # these go through a bunch of different aelfric thresholds but this only happens with model_loaded 
+            # comment them out if you want the standard evaluation
+
+    
+        scores = sweep_thresholds(model, x_test, y_test, a_train_embeddings, config["random_seed"])
+        print("\nText level:")
+        y_arr = np.array(y_test)
+        for th in np.arange(0.20, 0.81, 0.05):
+            _, t_labels, t_pred = text_level_predictions(scores, list(y_arr), list(parents_test), th)
+            t_labels, t_pred = np.array(t_labels), np.array(t_pred)
+            print(f"thr {th:.2f}: overall {np.mean(t_pred == t_labels)*100:.2f}  "
+                    f"Aelfric {np.mean(t_pred[t_labels == 1] == 1)*100:.2f}  Unknown {np.mean(t_pred[t_labels == 0] == 0)*100:.2f}")
+            # ---- end NEW ----
+    
 
         if evaluate_on_chunks and not config.get("train_on_chunks"):
             # Text-trained model on chunks: chunks of the same test texts, scored against the Aelfric training TEXTS
@@ -913,30 +939,29 @@ def main():
             evaluate(model, config, cx_test, cy_test, cparents_test, a_train_embeddings, logger, chunks=True,
                      info_test=cinfo_test, csv_path=f"data/predictions/{pred_name} (chunks).csv")
 
-
     else:
         config = {
            "learning_rate": 3e-4,
-           "weight_decay": 0.35,
+           "weight_decay": 0.05,
            "input_dim": 1024,
-           "hidden_dim": 50,
+           "hidden_dim": 200,
            "dropout_rate": 0.3,
            "num_epochs": 75,
            "batch_size": 32,
            "test_split": 0.3,
            "random_seed": 11,
            "num_samples": 1000,
-           "threshold": 0.45,
-           "aelfric_path": "data/sorted_embeddings/Train/Large Chunk/Aelfric",
-           "unknown_path": "data/sorted_embeddings/Train/Large Chunk/Unknown",
+           "threshold": 0.50,
+           "aelfric_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric",
+           "unknown_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown",
            # The first run creates split_file; later runs reuse it, so every machine gets the same test set.
            # If you change test_split or random_seed, point split_file at a new name (or delete the old file).
            "split_file": "split_ids.json",
            "export_split": True,
            # True = train and test on the chunk embeddings in <path>/chunks; False = whole-text embeddings (as before)
            "train_on_chunks": True,
-           "chunk_aa_pairs": 12000,   # Aelfric-Aelfric chunk pairs (always from two different texts)
-           "chunk_au_pairs": 12000,   # Aelfric-Unknown chunk pairs
+           "chunk_aa_pairs": 100000,   # Aelfric-Aelfric chunk pairs (always from two different texts)
+           "chunk_au_pairs": 100000,   # Aelfric-Unknown chunk pairs
        }
 
         chunks = bool(config.get("train_on_chunks"))
