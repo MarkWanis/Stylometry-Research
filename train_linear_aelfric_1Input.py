@@ -28,17 +28,19 @@ print("Using device:", device)
 config: dict = {
     "author": "Emma",
     "input_dim": 1024,
-    "hidden_dim": 256,
+    "hidden_dim": 128,
     "optimizer": "AdamW",
     "weight_decay": 0.001,
     "dropout_rate": 0.2,
-    "num_epochs": 1000,
+    "num_epochs": 50,
     "batch_size": 32,
     "test_split": 0.5,
     "aelfric_threshold": 0.7,
     "learning_rate": 1e-3,
     "random_seed": 11,
     "num_samples": int(1e5),
+    #"aelfric_path": "data/sorted_embeddings/Train/Large Chunk/Aelfric",
+    #"unknown_path": "data/sorted_embeddings/Train/Large Chunk/Unknown"
     "aelfric_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric",
     "unknown_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown"
 }
@@ -79,8 +81,13 @@ class Dataset(Dataset):
 def setup_logging():
     logging.basicConfig(level=logging.INFO)
     return logging.getLogger(__name__)
-    
 
+#This is to create a consistent seeding across the models because the model's training doesn't actually use a consistent seed
+def set_seed(seed: int) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed)
 """
 Creates a visualization of the training and testing errors over epochs. 
 The function dynamically adjusts the figure size based on the number of lines in the model description to ensure that all text is visible. 
@@ -261,8 +268,9 @@ Loads the data and prepares training pairs
 Returns: Training and testing sets along with Aelfric embeddings for later use in predictions.
 """
 def prepare_data():
-    X_a, names_a = load_embeddings("data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric")
-    X_u, names_u = load_embeddings("data/sorted_embeddings/Train/Large Chunk Headerless/Unknown")
+    X_a, names_a = load_embeddings(config["aelfric_path"])
+    X_u, names_u = load_embeddings(config["unknown_path"])
+
 
     y_a = np.ones(len(X_a))
     y_u = np.zeros(len(X_u))
@@ -272,7 +280,13 @@ def prepare_data():
     names = np.array(names_a + names_u)
 
     X_train, X_test, y_train, y_test, names_train, names_test = train_test_split(
-        X, y, names, test_size=0.2, random_state = config["random_seed"], stratify=y)
+        X, y, names, test_size=config["test_split"], random_state = config["random_seed"], stratify=y)
+        
+    print("Loaded embeddings...")
+    print(f"Train Embeddings: {X_train} ({len(X_train)})")
+    print(f"Train Labels: {y_train} ({len(y_train)})")
+    print(f"Test Embeddings: {X_test} ({len(X_test)})")
+    print(f"Test Labels: {y_test} ({len(y_test)})")
 
     return X_train, X_test, y_train, y_test, names_train, names_test
 
@@ -320,6 +334,7 @@ batch_size: The batch size for training.
 Returns: The trained model along with dictionaries containing in-sample and out-of-sample accuracies for overall, Aelfric, and Unknown classes.
 """
 def train_linear_model(x_train: np.ndarray, y_train: np.ndarray, x_test: np.ndarray, y_test: np.ndarray, config: dict) -> tuple[LinearBinaryModel, dict, dict]:
+    set_seed(config["random_seed"])
     x_tensor = torch.tensor(x_train, dtype=torch.float32).to(device)
     y_tensor = torch.tensor(y_train, dtype=torch.float32).unsqueeze(1).to(device)  # shape (N_total, 1)
 
@@ -596,10 +611,11 @@ def load_model(path):
     config = checkpoint["config"]
     fileOverwrite = True #change this variable to switch between the headerless file and the original one
     if(fileOverwrite):
-        config["aelfric_path"] = "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric"
-        config["unknown_path"] = "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown"
+        config["aelfric_path"] = "data/sorted_embeddings/Test/Large Chunk/Aelfric"
+        config["unknown_path"] = "data/sorted_embeddings/Test/Large Chunk/Unknown"
     model = LinearBinaryModel().to(device)
     model.load_state_dict(checkpoint["model_state_dict"])
+    model.eval() 
     logging.info(f"Loaded model from {path}")
     return model
     
@@ -612,8 +628,7 @@ def main():
     model_loaded = True  # Set to True if you want to load a pre-trained model instead of training a new one
 
     if model_loaded:
-        model_path = "models/linear_model (92_80_96) (11_04_2026 18-24).pth"  # Update with your model path
-        #model_path = "models/linear_model E(95_81_99) (10_12_2026 16-52).pth"
+        model_path = "models/linear_model (93_91_94) (12_06_2026 14-34).pth"  # Update with your model path
         model = load_model(model_path)
 
         # Prepare the training and testing data
