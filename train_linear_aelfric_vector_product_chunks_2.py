@@ -702,7 +702,7 @@ Returns: chunk embeddings (np.ndarray), the parent text ID of each chunk, and ea
 def load_chunk_embeddings(chunks_dir: str, details: bool = False) -> tuple:
     if not Path(chunks_dir).is_dir():
         raise FileNotFoundError(f"No chunk folder at {chunks_dir}")
-
+    
     embeddings, parent_ids, chunk_indexes, infos = [], [], [], []
     for f in tqdm(list_json_files(chunks_dir)):
         with open(f, 'r', encoding='utf-8') as file:
@@ -952,8 +952,12 @@ def main():
            "random_seed": 11,
            "num_samples": 1000,
            "threshold": 0.50,
+
+           #Make the initial run with the train data 
+           #Then load your model and switch the train in the path below to the test chunks
            "aelfric_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Aelfric",
            "unknown_path": "data/sorted_embeddings/Train/Large Chunk Headerless/Unknown",
+
            # The first run creates split_file; later runs reuse it, so every machine gets the same test set.
            # If you change test_split or random_seed, point split_file at a new name (or delete the old file).
            "split_file": "split_ids.json",
