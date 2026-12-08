@@ -628,7 +628,7 @@ def main():
     model_loaded = True  # Set to True if you want to load a pre-trained model instead of training a new one
 
     if model_loaded:
-        model_path = "models/linear_model (93_91_94) (12_06_2026 14-34).pth"  # Update with your model path
+        model_path = "models/linear_model (88_93_86) (12_06_2026 14-55).pth"  # Update with your model path
         model = load_model(model_path)
 
         # Prepare the training and testing data
