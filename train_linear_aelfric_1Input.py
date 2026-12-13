@@ -34,7 +34,7 @@ config: dict = {
     "dropout_rate": 0.2,
     "num_epochs": 50,
     "batch_size": 32,
-    "test_split": 0.5,
+    "test_split": 0.2,
     "aelfric_threshold": 0.7,
     "learning_rate": 1e-3,
     "random_seed": 11,
@@ -268,27 +268,43 @@ Loads the data and prepares training pairs
 Returns: Training and testing sets along with Aelfric embeddings for later use in predictions.
 """
 def prepare_data():
+
+    trainMode = True
+
     X_a, names_a = load_embeddings(config["aelfric_path"])
     X_u, names_u = load_embeddings(config["unknown_path"])
 
+    if trainMode:
 
-    y_a = np.ones(len(X_a))
-    y_u = np.zeros(len(X_u))
+        y_a = np.ones(len(X_a))
+        y_u = np.zeros(len(X_u))
 
-    X = np.vstack([X_a, X_u])
-    y = np.concatenate([y_a, y_u])
-    names = np.array(names_a + names_u)
+        X = np.vstack([X_a, X_u])
+        y = np.concatenate([y_a, y_u])
+        names = np.array(names_a + names_u)
 
-    X_train, X_test, y_train, y_test, names_train, names_test = train_test_split(
-        X, y, names, test_size=config["test_split"], random_state = config["random_seed"], stratify=y)
+        X_train, X_test, y_train, y_test, names_train, names_test = train_test_split(
+            X, y, names, test_size=config["test_split"], random_state = config["random_seed"], stratify=y)
+            
+        print("Loaded embeddings...")
+        print(f"Train Embeddings: {X_train} ({len(X_train)})")
+        print(f"Train Labels: {y_train} ({len(y_train)})")
+        print(f"Test Embeddings: {X_test} ({len(X_test)})")
+        print(f"Test Labels: {y_test} ({len(y_test)})")
+
+
+        return X_train, X_test, y_train, y_test, names_train, names_test
+    else:
+        y_a = np.ones(len(X_a))
+        y_u = np.zeros(len(X_u))
         
-    print("Loaded embeddings...")
-    print(f"Train Embeddings: {X_train} ({len(X_train)})")
-    print(f"Train Labels: {y_train} ({len(y_train)})")
-    print(f"Test Embeddings: {X_test} ({len(X_test)})")
-    print(f"Test Labels: {y_test} ({len(y_test)})")
+        X = np.vstack([X_a, X_u])
+        y = np.concatenate([y_a, y_u])
+        names = np.array(names_a + names_u)
 
-    return X_train, X_test, y_train, y_test, names_train, names_test
+
+
+        return [], X, [], y, [], names
 
 #This prints the names of the files that were incorrectly classified
 def print_misclassified(names, y_true, y_pred, split_name: str = "Test") -> None:
@@ -609,10 +625,10 @@ def load_model(path):
     global config
     checkpoint = torch.load(path, map_location=device)
     config = checkpoint["config"]
-    fileOverwrite = True #change this variable to switch between the headerless file and the original one
+    fileOverwrite = False #change this variable to switch between the headerless file and the original one
     if(fileOverwrite):
-        config["aelfric_path"] = "data/sorted_embeddings/Test/Large Chunk/Aelfric"
-        config["unknown_path"] = "data/sorted_embeddings/Test/Large Chunk/Unknown"
+        config["aelfric_path"] = "data/sorted_embeddings/Test/Large Chunk Headerless/Aelfric"
+        config["unknown_path"] = "data/sorted_embeddings/Test/Large Chunk Headerless/Unknown"
     model = LinearBinaryModel().to(device)
     model.load_state_dict(checkpoint["model_state_dict"])
     model.eval() 
@@ -625,10 +641,10 @@ def main():
 
     logger = setup_logging()
 
-    model_loaded = True  # Set to True if you want to load a pre-trained model instead of training a new one
+    model_loaded = False # Set to True if you want to load a pre-trained model instead of training a new one
 
     if model_loaded:
-        model_path = "models/linear_model (88_93_86) (12_06_2026 14-55).pth"  # Update with your model path
+        model_path = "models/linear_model (94_87_96) (12_12_2026 10-54).pth"  # Update with your model path
         model = load_model(model_path)
 
         # Prepare the training and testing data
@@ -671,6 +687,7 @@ def main():
         logger.info(f"Unknown accuracy: {class_acc['Unknown']*100:.2f}%")
 
         # Save the model with descriptive filename
+        #acc_str = f"{round(acc_overall*100)}_{0}_{round(class_acc['Unknown']*100)}"
         acc_str = f"{round(acc_overall*100)}_{round(class_acc['Aelfric']*100)}_{round(class_acc['Unknown']*100)}"
         timestamp_str = datetime.now().strftime("%m_%d_%Y %H-%M")
         model_filename = f"models/linear_model ({acc_str}) ({timestamp_str}).pth" 
